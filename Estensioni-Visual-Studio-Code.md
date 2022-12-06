@@ -1,4 +1,3 @@
-# ESTENSIONI INSTALLATE SU Visual Studio Code
 ## HTML
 * HTML Snippets
 ## CSS
