@@ -1,1 +1,1 @@
-Welcome to the SCUOLA wiki!
+# Welcome to the SCUOLA wiki!
