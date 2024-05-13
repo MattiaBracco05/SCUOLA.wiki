@@ -1,1 +1,1 @@
-Bracco Mattia - ITIS G. Rivoira - Indirizzo "Informatica"
+Bracco Mattia · ITIS G. Rivoira · Indirizzo "Informatica"
