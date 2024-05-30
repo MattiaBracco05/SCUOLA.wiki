@@ -1,4 +1,4 @@
-# Docuementazione del 15 maggio per la materia: Matematica
+# Matematica
 
 ## Studio di Funzione (Ripasso e Integrazioni)
 * Studio completo di funzioni polinomiali, razionali fratte, irrazionali, esponenziali e logaritmiche
