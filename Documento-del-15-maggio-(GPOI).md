@@ -1,4 +1,4 @@
-# Documentazione del 15 maggio per la materia: Gestione Progetto e Organizzazione d'Impresa
+# Gestione Progetto e Organizzazione d'Impresa
 
 ## Le aziende ed i mercati
 * L’azienda e le sue attività
